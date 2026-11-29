@@ -1,5 +1,5 @@
 # User Stories
 
-1. As a beginner coder, I want to learn and practice using Python, so that I can analyze and compute data from the dataset. 
-2. As a computational biologist, I want to clean the dataset, so that I can remove any missing values.
-3. As a computational biologist, I want to be able to compute the dataset, so that the descriptive statistics for the gene expression can be calculated.
+1. As a user, I want to train machine learning models so that the system can learn patterns from gene expression data.
+2. The system shall process uploaded datasets and generate predictions within a reasonable time.
+3. As a user, I want to view the detection and classification results so that I can identify the predicted leukemia subtype.
